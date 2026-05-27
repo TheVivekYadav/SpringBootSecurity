@@ -1,5 +1,6 @@
 package com.rudranonline.rudran.user.entity;
 
+import com.rudranonline.rudran.user.AccountStatus;
 import com.rudranonline.rudran.user.Role;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
@@ -38,5 +39,8 @@ public class User {
 //    Role
     @Enumerated(EnumType.STRING)
     private Role role;
+
+    private AccountStatus AccountStatus;
+
 
 }

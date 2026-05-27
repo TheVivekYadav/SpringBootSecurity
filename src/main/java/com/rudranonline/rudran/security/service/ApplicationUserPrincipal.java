@@ -1,5 +1,6 @@
 package com.rudranonline.rudran.security.service;
 
+import com.rudranonline.rudran.user.AccountStatus;
 import com.rudranonline.rudran.user.entity.User;
 import lombok.AllArgsConstructor;
 import org.jspecify.annotations.Nullable;
@@ -49,6 +50,6 @@ public class ApplicationUserPrincipal implements UserDetails {
 
     @Override
     public boolean isEnabled() {
-        return UserDetails.super.isEnabled();
+        return user.getAccountStatus() == AccountStatus.ACTIVE;
     }
 }
