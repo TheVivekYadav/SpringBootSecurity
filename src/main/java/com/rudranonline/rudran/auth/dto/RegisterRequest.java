@@ -1,5 +1,6 @@
 package com.rudranonline.rudran.auth.dto;
 
+import com.rudranonline.rudran.user.Role;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import lombok.*;

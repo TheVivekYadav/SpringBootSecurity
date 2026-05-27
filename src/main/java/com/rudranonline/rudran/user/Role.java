@@ -2,5 +2,7 @@ package com.rudranonline.rudran.user;
 
 public enum Role {
     FOUNDER_MEMBER,
-    FIELD_OFFICER
+    USER,
+    FIELD_OFFICER,
+    ADMIN
 }
