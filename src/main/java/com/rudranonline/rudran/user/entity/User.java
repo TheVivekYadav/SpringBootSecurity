@@ -1,4 +1,4 @@
-package com.rudranonline.rudran.user.entities;
+package com.rudranonline.rudran.user.entity;
 
 import com.rudranonline.rudran.user.Role;
 import jakarta.persistence.*;

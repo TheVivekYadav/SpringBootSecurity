@@ -2,9 +2,11 @@ package com.rudranonline.rudran.auth.service;
 
 import com.rudranonline.rudran.auth.dto.AuthResponse;
 import com.rudranonline.rudran.auth.dto.RegisterRequest;
-import com.rudranonline.rudran.user.entities.User;
-import com.rudranonline.rudran.user.repo.UserRepo;
+import com.rudranonline.rudran.user.entity.User;
+import com.rudranonline.rudran.user.repository.UserRepo;
+import org.springframework.stereotype.Service;
 
+@Service
 public class AuthService {
 
     private UserRepo repo;
@@ -21,10 +23,10 @@ public class AuthService {
         user.setPost(request.getPost());
         user.setVillageName(request.getVillageName());
 
-        repo.save(user);
+        User svdUser = repo.save(user);
 
-        AuthResponse authResponse = AuthResponse.builder
 
-        return new AuthResponse();
+
+        return AuthResponse.builder().id(svdUser.getId()).email(svdUser.getEmail()).build();
     }
 }
