@@ -11,6 +11,10 @@ public class AuthService {
 
     private UserRepo repo;
 
+    public AuthService(UserRepo repo) {
+        this.repo = repo;
+    }
+
     public AuthResponse register(RegisterRequest request) {
 
         User user = new User();
