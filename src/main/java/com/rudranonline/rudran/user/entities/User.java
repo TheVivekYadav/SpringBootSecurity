@@ -1,0 +1,38 @@
+package com.rudranonline.rudran.user.entities;
+
+import com.rudranonline.rudran.user.Role;
+import jakarta.persistence.*;
+import jakarta.validation.constraints.Email;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Table(name = "users")
+@Getter
+@Setter
+public class User {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Email
+    private String email;
+    private String password;
+
+    private String fatherName;
+
+//    Address Details
+    private String villageName;
+    private String post;
+    private String pin;
+    private String district;
+
+//    contact detail
+    private String mobile;
+
+//    Role
+    @Enumerated(EnumType.STRING)
+    private Role role;
+
+}

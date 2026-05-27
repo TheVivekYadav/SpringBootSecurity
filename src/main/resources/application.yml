@@ -14,3 +14,8 @@ spring:
     properties:
       hibernate:
         format_sql:
+
+  security:
+    user:
+      name: "vivek"
+      password: "0909"
